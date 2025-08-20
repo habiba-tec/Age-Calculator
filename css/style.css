@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+
+header {
+  background-color: white;
+  box-shadow: 0 0.1rem 0.9rem rgba(204, 203, 203, 0.4);
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header h2 {
+  font-size: 25px;
+  color: black;
+}
+
+.main {
+  display: flex;
+  height: 90vh;
+  align-items: center;
+  justify-content: center;
+}
+.main .calc-container {
+  padding: 35px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 0.5rem 1.2rem rgba(126, 122, 231, 0.37);
+}
+.main .calc-container input {
+  border: 1px solid rgb(211, 211, 211);
+  padding: 18px 30px;
+  border-radius: 4px;
+  width: 400px;
+  outline: none;
+}
+.main .calc-container input ::-moz-placeholder {
+  font-size: 14px;
+  font-weight: 400;
+}
+.main .calc-container input ::placeholder {
+  font-size: 14px;
+  font-weight: 400;
+}
+.main .calc-container button {
+  padding: 17px;
+  border-radius: 4px;
+  background-color: black;
+  color: white;
+}
+.main .calc-container .render-container {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.main .calc-container .render-container p {
+  color: rgb(31, 30, 30);
+  font-size: 25px;
+}/*# sourceMappingURL=style.css.map */
